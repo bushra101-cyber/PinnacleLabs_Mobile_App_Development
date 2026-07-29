@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pinnacle Fitness</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+
+    <meta name="theme-color" content="#7c3aed">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Pinnacle Fitness</h1>
+        <p>Your Personal Fitness Companion</p>
+
+    </header>
+
+    <main class="container">
+
+        <section class="dashboard">
+
+            <div class="card">
+
+                <h2>👣 Steps</h2>
+
+                <h1 id="steps">0</h1>
+
+                <button id="addSteps">
+                    +500 Steps
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h2>🔥 Calories</h2>
+
+                <h1 id="calories">
+                    0 kcal
+                </h1>
+
+            </div>
+
+            <div class="card">
+
+                <h2>📏 Distance</h2>
+
+                <h1 id="distance">
+                    0 km
+                </h1>
+
+            </div>
+
+            <div class="card">
+
+                <h2>💧 Water</h2>
+
+                <h1 id="water">
+                    0 L
+                </h1>
+
+                <button id="drinkWater">
+                    +250 ml
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="goal">
+
+            <h2>Daily Goal</h2>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+            <p id="goalText">
+                0 / 10000 Steps
+            </p>
+
+        </section>
+
+        <section class="workouts">
+
+            <h2>Workout Log</h2>
+
+            <input type="text" id="workoutInput" placeholder="Workout name">
+
+            <button id="addWorkoutBtn">
+                Add Workout
+            </button>
+
+            <ul id="workoutList"></ul>
+
+        </section>
+
+        <section class="stats">
+
+            <h2>Statistics</h2>
+
+            <div class="card small">
+
+                <h3>🔥 Streak</h3>
+
+                <p id="streak">
+                    0 Days
+                </p>
+
+            </div>
+
+            <div class="card small">
+
+                <h3>🏆 Badge</h3>
+
+                <p id="badge">
+                    Beginner
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="weekly">
+
+            <h2>Weekly Progress</h2>
+
+            <canvas id="weeklyChart" width="350" height="200">
+            </canvas>
+
+        </section>
+
+        <section class="actions">
+
+            <button id="reset">
+                Reset Progress
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            Pinnacle Fitness © 2026
+        </p>
+
+    </footer>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
